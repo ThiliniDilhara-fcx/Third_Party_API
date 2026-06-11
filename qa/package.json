@@ -1,0 +1,35 @@
+{
+  "name": "third-party-api-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA automation suite for the Third-Party developer integration API",
+  "scripts": {
+    "test": "jest --runInBand --forceExit",
+    "test:verbose": "jest --runInBand --forceExit --verbose",
+    "test:auth": "jest --runInBand --forceExit tests/api/auth.spec.ts",
+    "test:registry": "jest --runInBand --forceExit tests/api/registry.spec.ts",
+    "test:plans": "jest --runInBand --forceExit tests/api/plan-catalog.spec.ts",
+    "test:subs": "jest --runInBand --forceExit tests/api/subscriptions.spec.ts",
+    "test:keys": "jest --runInBand --forceExit tests/api/api-keys.spec.ts",
+    "test:files": "jest --runInBand --forceExit tests/api/files.spec.ts",
+    "test:dashboard": "jest --runInBand --forceExit tests/api/dashboard.spec.ts",
+    "test:webhook": "jest --runInBand --forceExit tests/api/stripe-webhook.spec.ts",
+    "test:errors": "jest --runInBand --forceExit tests/api/error-format.spec.ts",
+    "test:checkout": "MANUAL_CHECKOUT=true jest --runInBand --forceExit tests/api/subscriptions.spec.ts",
+    "test:report": "jest --runInBand --forceExit --json --outputFile=test-results.json; node scripts/update-bugs-report.js",
+    "report:bugs": "node scripts/update-bugs-report.js",
+    "coverage:check": "node scripts/coverage-check.js"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.0",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "fast-check": "^3.19.0",
+    "form-data": "^4.0.0",
+    "jest": "^29.7.0",
+    "jest-html-reporter": "^3.10.2",
+    "ts-jest": "^29.1.5",
+    "typescript": "^5.5.2"
+  }
+}

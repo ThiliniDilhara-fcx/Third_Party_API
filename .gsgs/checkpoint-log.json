@@ -1,0 +1,454 @@
+{
+  "checkpoints": [
+    {
+      "id": "1780486835",
+      "timestamp": "2026-06-03T11:40:35Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780486835",
+      "label": "auto"
+    },
+    {
+      "id": "1780486840",
+      "timestamp": "2026-06-03T11:40:40Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780486840",
+      "label": "auto"
+    },
+    {
+      "id": "1780486840",
+      "timestamp": "2026-06-03T11:40:40Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780486840",
+      "label": "auto"
+    },
+    {
+      "id": "1780487113",
+      "timestamp": "2026-06-03T11:45:13Z",
+      "tool": "Edit",
+      "file": "qa/.env.test",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487113",
+      "label": "auto"
+    },
+    {
+      "id": "1780487291",
+      "timestamp": "2026-06-03T11:48:11Z",
+      "tool": "Edit",
+      "file": "qa/.env.test",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487291",
+      "label": "auto"
+    },
+    {
+      "id": "1780487422",
+      "timestamp": "2026-06-03T11:50:22Z",
+      "tool": "Edit",
+      "file": "qa/tests/api/auth.spec.ts",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487422",
+      "label": "auto"
+    },
+    {
+      "id": "1780487422",
+      "timestamp": "2026-06-03T11:50:22Z",
+      "tool": "Edit",
+      "file": "qa/tests/api/auth.spec.ts",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487422",
+      "label": "auto"
+    },
+    {
+      "id": "1780487461",
+      "timestamp": "2026-06-03T11:51:01Z",
+      "tool": "Edit",
+      "file": "qa/tests/api/auth.spec.ts",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487461",
+      "label": "auto"
+    },
+    {
+      "id": "1780487528",
+      "timestamp": "2026-06-03T11:52:08Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487528",
+      "label": "auto"
+    },
+    {
+      "id": "1780487539",
+      "timestamp": "2026-06-03T11:52:18Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487539",
+      "label": "auto"
+    },
+    {
+      "id": "1780487539",
+      "timestamp": "2026-06-03T11:52:19Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487539",
+      "label": "auto"
+    },
+    {
+      "id": "1780487582",
+      "timestamp": "2026-06-03T11:53:02Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487582",
+      "label": "auto"
+    },
+    {
+      "id": "1780487589",
+      "timestamp": "2026-06-03T11:53:09Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487589",
+      "label": "auto"
+    },
+    {
+      "id": "1780487611",
+      "timestamp": "2026-06-03T11:53:31Z",
+      "tool": "Edit",
+      "file": "STATUS.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487611",
+      "label": "auto"
+    },
+    {
+      "id": "1780487616",
+      "timestamp": "2026-06-03T11:53:36Z",
+      "tool": "Edit",
+      "file": "STATUS.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780487616",
+      "label": "auto"
+    },
+    {
+      "id": "1780488281",
+      "timestamp": "2026-06-03T12:04:41Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780488281",
+      "label": "auto"
+    },
+    {
+      "id": "1780489285",
+      "timestamp": "2026-06-03T12:21:25Z",
+      "tool": "Write",
+      "file": "GSGS_FRAMEWORK_FEEDBACK.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780489285",
+      "label": "auto"
+    },
+    {
+      "id": "1780501998",
+      "timestamp": "2026-06-03T15:53:18Z",
+      "tool": "Edit",
+      "file": "qa/tests/api/subscriptions.spec.ts",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780501998",
+      "label": "auto"
+    },
+    {
+      "id": "1780501998",
+      "timestamp": "2026-06-03T15:53:18Z",
+      "tool": "Edit",
+      "file": "qa/tests/api/subscriptions.spec.ts",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780501998",
+      "label": "auto"
+    },
+    {
+      "id": "1780502696",
+      "timestamp": "2026-06-03T16:04:56Z",
+      "tool": "Edit",
+      "file": "qa/.env.test",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780502696",
+      "label": "auto"
+    },
+    {
+      "id": "1780503181",
+      "timestamp": "2026-06-03T16:13:01Z",
+      "tool": "Edit",
+      "file": "qa/tests/api/api-keys.spec.ts",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780503181",
+      "label": "auto"
+    },
+    {
+      "id": "1780503191",
+      "timestamp": "2026-06-03T16:13:11Z",
+      "tool": "Edit",
+      "file": "qa/tests/api/api-keys.spec.ts",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780503191",
+      "label": "auto"
+    },
+    {
+      "id": "1780503199",
+      "timestamp": "2026-06-03T16:13:19Z",
+      "tool": "Edit",
+      "file": "qa/tests/api/api-keys.spec.ts",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780503199",
+      "label": "auto"
+    },
+    {
+      "id": "1780503240",
+      "timestamp": "2026-06-03T16:14:00Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780503240",
+      "label": "auto"
+    },
+    {
+      "id": "1780504598",
+      "timestamp": "2026-06-03T16:36:38Z",
+      "tool": "Edit",
+      "file": "GSGS_FRAMEWORK_FEEDBACK.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780504598",
+      "label": "auto"
+    },
+    {
+      "id": "1780504638",
+      "timestamp": "2026-06-03T16:37:18Z",
+      "tool": "Edit",
+      "file": "GSGS_FRAMEWORK_FEEDBACK.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780504638",
+      "label": "auto"
+    },
+    {
+      "id": "1780504659",
+      "timestamp": "2026-06-03T16:37:39Z",
+      "tool": "Edit",
+      "file": "GSGS_FRAMEWORK_FEEDBACK.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780504659",
+      "label": "auto"
+    },
+    {
+      "id": "1780504666",
+      "timestamp": "2026-06-03T16:37:46Z",
+      "tool": "Edit",
+      "file": "GSGS_FRAMEWORK_FEEDBACK.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780504666",
+      "label": "auto"
+    },
+    {
+      "id": "1780504666",
+      "timestamp": "2026-06-03T16:37:46Z",
+      "tool": "Edit",
+      "file": "GSGS_FRAMEWORK_FEEDBACK.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780504666",
+      "label": "auto"
+    },
+    {
+      "id": "1780543657",
+      "timestamp": "2026-06-04T03:27:37Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780543657",
+      "label": "auto"
+    },
+    {
+      "id": "1780546088",
+      "timestamp": "2026-06-04T04:08:08Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780546088",
+      "label": "auto"
+    },
+    {
+      "id": "1780546096",
+      "timestamp": "2026-06-04T04:08:16Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780546096",
+      "label": "auto"
+    },
+    {
+      "id": "1780546387",
+      "timestamp": "2026-06-04T04:13:07Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780546387",
+      "label": "auto"
+    },
+    {
+      "id": "1780550485",
+      "timestamp": "2026-06-04T05:21:25Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780550485",
+      "label": "auto"
+    },
+    {
+      "id": "1780572660",
+      "timestamp": "2026-06-04T11:31:00Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780572660",
+      "label": "auto"
+    },
+    {
+      "id": "1780572907",
+      "timestamp": "2026-06-04T11:35:07Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780572907",
+      "label": "auto"
+    },
+    {
+      "id": "1780573897",
+      "timestamp": "2026-06-04T11:51:37Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780573897",
+      "label": "auto"
+    },
+    {
+      "id": "1780908527",
+      "timestamp": "2026-06-08T08:48:47Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780908527",
+      "label": "auto"
+    },
+    {
+      "id": "1780909630",
+      "timestamp": "2026-06-08T09:07:10Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780909630",
+      "label": "auto"
+    },
+    {
+      "id": "1780915447",
+      "timestamp": "2026-06-08T10:44:07Z",
+      "tool": "Write",
+      "file": "qa/BUG-006-report.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780915447",
+      "label": "auto"
+    },
+    {
+      "id": "1780917872",
+      "timestamp": "2026-06-08T11:24:32Z",
+      "tool": "Edit",
+      "file": ".env",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780917872",
+      "label": "auto"
+    },
+    {
+      "id": "1780918004",
+      "timestamp": "2026-06-08T11:26:44Z",
+      "tool": "Edit",
+      "file": ".env",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780918004",
+      "label": "auto"
+    },
+    {
+      "id": "1780918528",
+      "timestamp": "2026-06-08T11:35:28Z",
+      "tool": "Write",
+      "file": "/Users/futurecx/.claude/projects/-Users-futurecx-Third-party-API/memory/jira-filing-rules.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780918528",
+      "label": "auto"
+    },
+    {
+      "id": "1780918537",
+      "timestamp": "2026-06-08T11:35:37Z",
+      "tool": "Write",
+      "file": "/Users/futurecx/.claude/projects/-Users-futurecx-Third-party-API/memory/jira-instance-config.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780918537",
+      "label": "auto"
+    },
+    {
+      "id": "1780918563",
+      "timestamp": "2026-06-08T11:36:03Z",
+      "tool": "Write",
+      "file": "/Users/futurecx/.claude/projects/-Users-futurecx-Third-party-API/memory/MEMORY.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780918563",
+      "label": "auto"
+    },
+    {
+      "id": "1780919847",
+      "timestamp": "2026-06-08T11:57:27Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780919847",
+      "label": "auto"
+    },
+    {
+      "id": "1780919847",
+      "timestamp": "2026-06-08T11:57:27Z",
+      "tool": "Edit",
+      "file": "qa/BUG_REPORT.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780919847",
+      "label": "auto"
+    },
+    {
+      "id": "1780920080",
+      "timestamp": "2026-06-08T12:01:20Z",
+      "tool": "Edit",
+      "file": "/Users/futurecx/.claude/skills/gsgs/scripts/hooks/jira-fields-gate.sh",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780920080",
+      "label": "auto"
+    },
+    {
+      "id": "1780920080",
+      "timestamp": "2026-06-08T12:01:20Z",
+      "tool": "Edit",
+      "file": "/Users/futurecx/.claude/skills/gsgs/scripts/hooks/jira-fields-gate.sh",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780920080",
+      "label": "auto"
+    },
+    {
+      "id": "1780921064",
+      "timestamp": "2026-06-08T12:17:44Z",
+      "tool": "Edit",
+      "file": "/Users/futurecx/.claude/projects/-Users-futurecx-Third-party-API/memory/jira-filing-rules.md",
+      "git_sha": "",
+      "snap_dir": "/Users/futurecx/Third_party_API/.gsgs/checkpoints/1780921064",
+      "label": "auto"
+    }
+  ]
+}

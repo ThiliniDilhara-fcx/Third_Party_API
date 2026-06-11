@@ -1,0 +1,65 @@
+# Bug Report
+
+| Field | Value |
+|-------|-------|
+| Project | Third-Party-API |
+| Version | proration release (2026-05-25) |
+| QA Engineer | ayesha@futurecx.com |
+| Environment | https://sw.api.test.bethelnet.au/api/v1/third-party |
+| Last run | 2026-06-03 |
+
+---
+
+## Test Run Summary
+
+| Metric | Count |
+|--------|-------|
+| Total tests | 80 |
+| Passed | 12 |
+| Failed | 68 |
+| Pass rate | 15.0% |
+
+---
+
+## Severity Guide
+
+- **S1 Critical:** auth bypass, data loss, crash
+- **S2 High:** major feature broken, no workaround
+- **S3 Medium:** wrong behaviour, workaround exists
+- **S4 Low:** cosmetic / minor
+
+---
+
+## Failing Tests (triage into BUG-NNN below)
+
+- TC-REG-001 — `GET /registry/check-status` returns 500 instead of 200 → BUG-001
+- TC-SUB-006 / TC-SUB-007..010 — `POST /subscriptions/change-plan` returns 500 (DB schema) → BUG-002
+
+---
+
+## Bugs
+
+### BUG-001: `GET /registry/check-status` returns 500 INTERNAL (S2)
+- Jira: [SCRUM-9](https://sithumravishka1.atlassian.net/browse/SCRUM-9) — assigned to Sithum Ravishka
+- Test Case: TC-REG-001
+- Endpoint: `GET /api/v1/third-party/registry/check-status`
+- Expected: `200` with registry status payload (per API reference)
+- Actual: `500 INTERNAL` — `"Failed to read registry"`. Registry RPC read appears to fail server-side.
+- Status: OPEN
+
+### BUG-002: `POST /subscriptions/change-plan` returns 500 — missing DB column (S2)
+- Test Case: TC-SUB-006 (checkout-via-change-plan), affects TC-SUB-007..010
+- Endpoint: `POST /api/v1/third-party/subscriptions/change-plan`
+- Repro: authenticated account whose current/cancelled plan is in grace; send `{newPlanId, successUrl, cancelUrl}`.
+- Expected: `200` with Stripe `redirectUrl` (proration checkout), OR a documented 4xx code.
+- Actual: `500 INTERNAL` — `{"error":{"code":"INTERNAL","message":"column \"proration_replaces_subscription_id\" does not exist"}}`. A proration migration has not been applied to the test DB.
+- Impact: **Blocks the entire manual Stripe checkout flow** — an account in grace cannot start a new sub (`409 IN_GRACE`) and cannot change plan (this 500), so no checkout URL can be generated.
+- Status: OPEN
+
+---
+
+## QA Sign-Off
+
+- [ ] All S1/S2 bugs VERIFIED fixed
+- [ ] Deferred bugs approved by PM
+- [ ] Pass rate >= 90%

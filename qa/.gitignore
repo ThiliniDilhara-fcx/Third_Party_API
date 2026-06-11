@@ -1,0 +1,6 @@
+node_modules/
+.env.test
+test-results.json
+test-report.html
+reports/
+*.log
